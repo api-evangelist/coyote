@@ -92,9 +92,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Coyote Agentic Access](https://apis.io/agentic-access/coyote/coyote-agentic-access/)
+- [Coyote Logistics Agentic Access](https://apis.io/agentic-access/coyote/coyote-agentic-access/)
 
-#### JSON Schema (96)
+#### JSON Schema (115)
 
 The data models the API reads and writes.
 
@@ -113,23 +113,24 @@ The data models the API reads and writes.
 - [CarrierQuote](https://apis.io/schemas/coyote/carrierquote/)
 - [Commodity](https://apis.io/schemas/coyote/commodity/)
 - [Contact](https://apis.io/schemas/coyote/contact/)
-- [CurrencyType](https://apis.io/schemas/coyote/currencytype/)
-- [Customer](https://apis.io/schemas/coyote/customer/)
-- [DestinationRequirements](https://apis.io/schemas/coyote/destinationrequirements/)
-- [Dimension](https://apis.io/schemas/coyote/dimension/)
-- [Distance](https://apis.io/schemas/coyote/distance/)
-- [DocumentRequest](https://apis.io/schemas/coyote/documentrequest/)
-- [DriverWorkType](https://apis.io/schemas/coyote/driverworktype/)
-- [Enums_Currency](https://apis.io/schemas/coyote/enums_currency/)
-- [Enums_CurrencyType](https://apis.io/schemas/coyote/enums_currencytype/)
-- [Enums_DimensionUnit](https://apis.io/schemas/coyote/enums_dimensionunit/)
-- …and 71 more published on APIs.io
+- [Coyote.Systems.ExternalApi.Contracts.Models.AssociatedEntities.AssociatedEntity](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-associated-entities-associated-entity/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.AvailableLoads.AvailableLoad](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-available-loads-available-load/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.AvailableLoads.AvailableLoadsRequest](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-available-loads-available-loads-request/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.AvailableLoads.PagedAvailableLoads](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-available-loads-paged-available-loads/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.Booking.BookingRequest](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-booking-booking-request/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.Booking.BookingRequestStatus](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-booking-booking-request-status/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.Documents.DocumentRequest](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-documents-document-request/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.LoadBuilding.Load](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-load-building-load/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.LoadBuilding.LoadRequestStatus](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-load-building-load-request-status/)
+- [Coyote.Systems.ExternalApi.Contracts.Models.LoadSearch.LoadSearchResult](https://apis.io/schemas/coyote/coyote-coyote-systems-external-api-contracts-models-load-search-load-search-result/)
+- …and 90 more published on APIs.io
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Apis Context](https://apis.io/jsonld/coyote/apis/)
+- [Coyote Context](https://apis.io/jsonld/coyote/coyote-context/)
 
 #### Examples (24)
 
@@ -173,35 +174,36 @@ Postman and Open Collection request collections.
 - [CoyoteGO Associated Entities API Shipper - Shipment APIs API](https://apis.io/collections/coyote/open-coyote-shipper-shipment-apis-api/)
 - [CoyoteGO Associated Entities API Shipper - Tracking APIs API](https://apis.io/collections/coyote/open-coyote-shipper-tracking-apis-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Coyote Logistics — jsonschema rules](https://apis.io/rules/coyote/coyote-jsonschema-spectral-rules/)
+- [Coyote Logistics API Rules](https://apis.io/rules/coyote/coyote-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Coyote Domain Security](https://apis.io/security/coyote/coyote-domain-security/)
+- [Coyote Logistics Domain Security](https://apis.io/security/coyote/coyote-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Coyote Plans Pricing](https://apis.io/plans/coyote/coyote-plans-pricing/)
+- [Coyote Logistics Plans Pricing](https://apis.io/plans/coyote/coyote-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Coyote Rate Limits](https://apis.io/rate-limits/coyote/coyote-rate-limits/)
+- [Coyote Logistics Rate Limits](https://apis.io/rate-limits/coyote/coyote-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Coyote Finops](https://apis.io/finops/coyote/coyote-finops/)
+- [Coyote Logistics Finops](https://apis.io/finops/coyote/coyote-finops/)
 
 ## Where to find this API
 
@@ -209,25 +211,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://coyote.com/)
 - [Documentation](https://api2-dev.coyote.com/)
-- [Pricing](https://coyote.com/technology/)
-- [Blog](https://coyote.com/resources/)
 - [GitHub](https://github.com/coyote-team)
 - [Status](https://tracking.coyote.com/)
 
 ## API Evangelist rating
 
-**Kin Score 29.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 52.5 |
+| Contract quality | 63.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 13.2 |
+| Access clarity | 10.6 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -250,8 +250,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.2** — Telecommunications
+**Regulatory alignment 9.2** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/coyote/](https://apis.io/providers/coyote/).
 
